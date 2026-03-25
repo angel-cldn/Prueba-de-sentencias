@@ -6,15 +6,16 @@ if numero >= 0:
 
 
 #Serie 2 (Uso de if-else)
-    nombre = "David"
-    apellido = "Godoy"
+nombre = input("Escribe el nombre: ")
+apellido = input("Escribe el apellido: ")
 
-    if nombre == "David" or apellido == "Godoy":
-        print("Bienvenido David Godoy")
+if nombre == "David" or apellido == "Godoy":
+    print("Bienvenido David Godoy")
+    
+else: 
+    print ("Bienvenido David Godoy"
 
-    else nombre == "David" or apellido == "Godoy":
-        print("Bienvenido Seah Imeri")
-
+           
 #Serie 3 (Uso de elif)
     if 90 <= numero <= 100:
          print("Excelente")
@@ -24,13 +25,6 @@ if numero >= 0:
          print("Regular")
     elif 60 <= numero:
         print ("Reprobado")
-
-
-
-
-
-
-
 
 
 #Serie 4 (If anidado)
